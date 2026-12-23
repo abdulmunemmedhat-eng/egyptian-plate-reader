@@ -1,0 +1,38 @@
+{
+  "split": "val",
+  "recognizer": "crnn",
+  "n": 297,
+  "exact": 0.6835016835016835,
+  "thresholds": [
+    {
+      "threshold": 0.3,
+      "coverage": 0.98989898989899,
+      "precision": 0.6870748299319728,
+      "accepted": 294
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.8249158249158249,
+      "precision": 0.7714285714285715,
+      "accepted": 245
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.7003367003367004,
+      "precision": 0.8269230769230769,
+      "accepted": 208
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.5252525252525253,
+      "precision": 0.8717948717948718,
+      "accepted": 156
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.32996632996632996,
+      "precision": 0.8775510204081632,
+      "accepted": 98
+    }
+  ]
+}

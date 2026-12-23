@@ -1,0 +1,483 @@
+{
+  "n": 294,
+  "detection_recall_iou50": 0.7517006802721088,
+  "end_to_end_exact": 0.42517006802721086,
+  "accepted_rate": 0.8503401360544217,
+  "precision_when_accepted": 0.5,
+  "ms_per_image": 156.49918147495814,
+  "failures": [
+    {
+      "id": "0001",
+      "detected": true,
+      "iou": 0.558,
+      "confidence": 0.401,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0025",
+      "detected": true,
+      "iou": 0.505,
+      "confidence": 0.327,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 2,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0048",
+      "detected": true,
+      "iou": 0.341,
+      "confidence": 0.519,
+      "gt_shape": "3d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0053",
+      "detected": true,
+      "iou": 0.869,
+      "confidence": 0.489,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0056",
+      "detected": true,
+      "iou": 0.804,
+      "confidence": 0.524,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0078",
+      "detected": true,
+      "iou": 0.672,
+      "confidence": 0.373,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0082",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "3d+3l"
+    },
+    {
+      "id": "0103",
+      "detected": true,
+      "iou": 0.821,
+      "confidence": 0.654,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0120",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "3d+3l"
+    },
+    {
+      "id": "0122",
+      "detected": true,
+      "iou": 0.782,
+      "confidence": 0.478,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0126",
+      "detected": true,
+      "iou": 0.768,
+      "confidence": 0.468,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0128",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "2d+1l"
+    },
+    {
+      "id": "0129",
+      "detected": true,
+      "iou": 0.221,
+      "confidence": 0.253,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 6,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0130",
+      "detected": true,
+      "iou": 0.218,
+      "confidence": 0.756,
+      "gt_shape": "1d+1l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0139",
+      "detected": true,
+      "iou": 0.631,
+      "confidence": 0.524,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0142",
+      "detected": true,
+      "iou": 0.0,
+      "confidence": 0.402,
+      "gt_shape": "4d+2l",
+      "pred_shape": "1d+2l",
+      "edits": {
+        "sub": 6,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0150",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "4d+2l"
+    },
+    {
+      "id": "0151",
+      "detected": true,
+      "iou": 0.576,
+      "confidence": 0.73,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 2
+      }
+    },
+    {
+      "id": "0160",
+      "detected": true,
+      "iou": 0.815,
+      "confidence": 0.412,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0167",
+      "detected": true,
+      "iou": 0.451,
+      "confidence": 0.308,
+      "gt_shape": "3d+3l",
+      "pred_shape": "2d+3l",
+      "edits": {
+        "sub": 4,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0177",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "1d+2l"
+    },
+    {
+      "id": "0178",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "2d+2l"
+    },
+    {
+      "id": "0188",
+      "detected": true,
+      "iou": 0.489,
+      "confidence": 0.344,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0193",
+      "detected": true,
+      "iou": 0.797,
+      "confidence": 0.784,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0201",
+      "detected": true,
+      "iou": 0.812,
+      "confidence": 0.754,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0213",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "4d+3l"
+    },
+    {
+      "id": "0228",
+      "detected": true,
+      "iou": 0.513,
+      "confidence": 0.313,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 4,
+        "del": 0,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0246",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "4d+3l"
+    },
+    {
+      "id": "0248",
+      "detected": true,
+      "iou": 0.232,
+      "confidence": 0.43,
+      "gt_shape": "4d+2l",
+      "pred_shape": "2d+2l",
+      "edits": {
+        "sub": 4,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0264",
+      "detected": true,
+      "iou": 0.0,
+      "confidence": 0.438,
+      "gt_shape": "4d+3l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 7,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0289",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "1d+3l"
+    },
+    {
+      "id": "0304",
+      "detected": true,
+      "iou": 0.0,
+      "confidence": 0.638,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 4,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0317",
+      "pred": "",
+      "detected": false,
+      "iou": 0.0,
+      "confidence": 0.0,
+      "gt_shape": "3d+3l"
+    },
+    {
+      "id": "0318",
+      "detected": true,
+      "iou": 0.63,
+      "confidence": 0.52,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0339",
+      "detected": true,
+      "iou": 0.714,
+      "confidence": 0.566,
+      "gt_shape": "1d+1l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0341",
+      "detected": true,
+      "iou": 0.797,
+      "confidence": 0.436,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+2l",
+      "edits": {
+        "sub": 1,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0346",
+      "detected": true,
+      "iou": 0.757,
+      "confidence": 0.578,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0351",
+      "detected": true,
+      "iou": 0.478,
+      "confidence": 0.349,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0369",
+      "detected": true,
+      "iou": 0.457,
+      "confidence": 0.747,
+      "gt_shape": "4d+3l",
+      "pred_shape": "2d+1l",
+      "edits": {
+        "sub": 5,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0379",
+      "detected": true,
+      "iou": 0.513,
+      "confidence": 0.852,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    }
+  ],
+  "n_vehicle_images": 294,
+  "recognizer": "crnn",
+  "deskew": false
+}

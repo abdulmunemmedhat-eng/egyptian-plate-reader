@@ -1,0 +1,7 @@
+{
+  "photos": 600,
+  "samples": 6540,
+  "positives": 1751,
+  "val_accuracy": 0.9745158002038736,
+  "train_seconds": 49.1
+}

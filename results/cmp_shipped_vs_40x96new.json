@@ -1,0 +1,43 @@
+{
+  "split": "val",
+  "plates": 297,
+  "a": {
+    "model": "models/crnn.onnx",
+    "exact": 0.6767676767676768,
+    "seconds": 0.97,
+    "ms_per_plate": 3.28
+  },
+  "b": {
+    "model": "models/crnn_40x96_new.onnx",
+    "exact": 0.4612794612794613,
+    "seconds": 0.98,
+    "ms_per_plate": 3.29
+  },
+  "a_right_b_wrong": 81,
+  "b_right_a_wrong": 17,
+  "mcnemar_p": 0.0,
+  "examples_a_right_b_wrong": [
+    "0024_license_plate_1",
+    "0035_license_plate_1",
+    "0044_license_plate_1",
+    "0060_license_plate_1",
+    "0118_license_plate_1",
+    "0131_license_plate_1",
+    "0133_license_plate_1",
+    "0175_license_plate_1",
+    "0216_license_plate_1",
+    "0294_license_plate_1"
+  ],
+  "examples_b_right_a_wrong": [
+    "0030_license_plate_1",
+    "0090_license_plate_1",
+    "0173_license_plate_1",
+    "0551_license_plate_1",
+    "0759_license_plate_1",
+    "0792_license_plate_1",
+    "0936_license_plate_1",
+    "0955_license_plate_1",
+    "1074_license_plate_1",
+    "1111_license_plate_1"
+  ]
+}

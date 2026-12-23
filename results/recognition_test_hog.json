@@ -1,0 +1,470 @@
+{
+  "n": 297,
+  "plate_exact": 0.25252525252525254,
+  "digits_exact": 0.5589225589225589,
+  "letters_exact": 0.3501683501683502,
+  "char_error_rate": 0.3456389289722624,
+  "accepted_rate": 0.3367003367003367,
+  "precision_when_accepted": 0.51,
+  "coverage_correct": 0.1717171717171717,
+  "ms_per_plate": 8.21256236195163,
+  "failures": [
+    {
+      "id": "0001_license_plate_1",
+      "confidence": 0.305,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0009_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0025_license_plate_1",
+      "confidence": 0.181,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 5,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0047_license_plate_1",
+      "pred": "س",
+      "confidence": 0.157,
+      "plausible": false,
+      "gt_shape": "1d+2l"
+    },
+    {
+      "id": "0056_license_plate_1",
+      "confidence": 0.342,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "5d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0078_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0083_license_plate_2",
+      "confidence": 0.305,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0097_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0103_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0109_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "2d+3l",
+      "edits": {
+        "sub": 5,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0120_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0122_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0123_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0124_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0126_license_plate_1",
+      "confidence": 0.342,
+      "plausible": false,
+      "gt_shape": "4d+3l",
+      "pred_shape": "6d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 2
+      }
+    },
+    {
+      "id": "0129_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0139_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0142_license_plate_1",
+      "confidence": 0.238,
+      "plausible": false,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+0l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0150_license_plate_1",
+      "confidence": 0.342,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 0,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0151_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0160_license_plate_1",
+      "pred": "س ى ى د",
+      "confidence": 0.238,
+      "plausible": false,
+      "gt_shape": "3d+3l"
+    },
+    {
+      "id": "0167_license_plate_1",
+      "confidence": 0.208,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "1d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 3,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0169_license_plate_1",
+      "confidence": 0.208,
+      "plausible": false,
+      "gt_shape": "2d+1l",
+      "pred_shape": "3d+0l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0171_license_plate_1",
+      "confidence": 0.342,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "5d+2l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0177_license_plate_1",
+      "pred": "",
+      "confidence": 0.092,
+      "plausible": false,
+      "gt_shape": "1d+2l"
+    },
+    {
+      "id": "0178_license_plate_1",
+      "pred": "ص أ أ",
+      "confidence": 0.208,
+      "plausible": false,
+      "gt_shape": "2d+2l"
+    },
+    {
+      "id": "0187_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "1d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 2
+      }
+    },
+    {
+      "id": "0188_license_plate_1",
+      "confidence": 0.305,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0193_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0194_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0201_license_plate_1",
+      "confidence": 0.305,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0209_license_plate_1",
+      "confidence": 0.238,
+      "plausible": false,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+0l",
+      "edits": {
+        "sub": 0,
+        "del": 3,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0211_license_plate_1",
+      "confidence": 0.382,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "5d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 0,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0214_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 3,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0228_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0241_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "1d+1l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 5,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0258_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0260_license_plate_1",
+      "pred": "ص",
+      "confidence": 0.157,
+      "plausible": false,
+      "gt_shape": "2d+2l"
+    },
+    {
+      "id": "0264_license_plate_1",
+      "confidence": 0.27,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0272_license_plate_1",
+      "confidence": 0.238,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 2,
+        "ins": 0
+      }
+    }
+  ],
+  "recognizer": "hog",
+  "deskew": false
+}

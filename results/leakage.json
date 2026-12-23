@@ -1,0 +1,78 @@
+{
+  "kind": "plates",
+  "items": 1978,
+  "same_split_min": 20,
+  "cross_split_min": 20,
+  "closest_cross_split": [
+    {
+      "distance": 20,
+      "a": "0242_license_plate_1",
+      "b": "1013_license_plate_1",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 21,
+      "a": "0382_license_plate_1",
+      "b": "1013_license_plate_1",
+      "split_a": "test",
+      "split_b": "val"
+    },
+    {
+      "distance": 21,
+      "a": "0382_license_plate_1",
+      "b": "1166_license_plate_1",
+      "split_a": "test",
+      "split_b": "val"
+    },
+    {
+      "distance": 21,
+      "a": "1013_license_plate_1",
+      "b": "1142_license_plate_1",
+      "split_a": "val",
+      "split_b": "train"
+    },
+    {
+      "distance": 23,
+      "a": "0242_license_plate_1",
+      "b": "0382_license_plate_1",
+      "split_a": "train",
+      "split_b": "test"
+    },
+    {
+      "distance": 23,
+      "a": "0242_license_plate_1",
+      "b": "1166_license_plate_1",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 23,
+      "a": "1129_license_plate_1",
+      "b": "1551_license_plate_1",
+      "split_a": "train",
+      "split_b": "test"
+    },
+    {
+      "distance": 23,
+      "a": "1166_license_plate_1",
+      "b": "1551_license_plate_1",
+      "split_a": "val",
+      "split_b": "test"
+    },
+    {
+      "distance": 23,
+      "a": "1551_license_plate_1",
+      "b": "2039_license_plate_1",
+      "split_a": "test",
+      "split_b": "val"
+    },
+    {
+      "distance": 24,
+      "a": "0382_license_plate_1",
+      "b": "1129_license_plate_1",
+      "split_a": "test",
+      "split_b": "train"
+    }
+  ]
+}

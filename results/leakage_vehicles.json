@@ -1,0 +1,78 @@
+{
+  "kind": "vehicles",
+  "items": 2031,
+  "same_split_min": 20,
+  "cross_split_min": 20,
+  "closest_cross_split": [
+    {
+      "distance": 20,
+      "a": "0213",
+      "b": "0908",
+      "split_a": "test",
+      "split_b": "train"
+    },
+    {
+      "distance": 22,
+      "a": "0551",
+      "b": "2010",
+      "split_a": "val",
+      "split_b": "test"
+    },
+    {
+      "distance": 23,
+      "a": "0772",
+      "b": "2067",
+      "split_a": "val",
+      "split_b": "train"
+    },
+    {
+      "distance": 24,
+      "a": "0394",
+      "b": "1853",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 25,
+      "a": "0056",
+      "b": "1839",
+      "split_a": "test",
+      "split_b": "train"
+    },
+    {
+      "distance": 25,
+      "a": "1839",
+      "b": "1853",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 26,
+      "a": "0197",
+      "b": "1853",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 26,
+      "a": "0258",
+      "b": "1058",
+      "split_a": "test",
+      "split_b": "val"
+    },
+    {
+      "distance": 27,
+      "a": "0197",
+      "b": "1043",
+      "split_a": "train",
+      "split_b": "val"
+    },
+    {
+      "distance": 27,
+      "a": "0197",
+      "b": "1045",
+      "split_a": "train",
+      "split_b": "val"
+    }
+  ]
+}

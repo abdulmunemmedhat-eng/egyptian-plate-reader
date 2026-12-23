@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/crnn.pt
+models/crnn_best.pt
+models/crnn_plates_only.onnx
+.DS_Store
+models/

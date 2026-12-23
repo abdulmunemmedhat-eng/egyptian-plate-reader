@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "egplate"
+version = "1.1.0"
+description = "Egyptian license plate reader: classical detection + CRNN/CTC recognition, CPU only"
+requires-python = ">=3.9"
+license = { file = "LICENSE.md" }
+dependencies = [
+  "numpy==2.2.6",
+  "opencv-python-headless==5.1.0.95",
+  "onnxruntime==1.23.2",
+]
+
+[project.optional-dependencies]
+train = ["torch==2.4.1", "onnx==1.23.2"]
+dev = ["pytest==9.2.0"]
+
+[project.scripts]
+plate-read = "egplate.cli:main"
+
+[tool.setuptools]
+packages = ["egplate"]
+
+[tool.setuptools.package-data]
+egplate = ["../models/*"]

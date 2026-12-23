@@ -1,0 +1,495 @@
+{
+  "n": 297,
+  "plate_exact": 0.7205387205387206,
+  "digits_exact": 0.9090909090909091,
+  "letters_exact": 0.7575757575757576,
+  "char_error_rate": 0.10412057078723744,
+  "accepted_rate": 0.98989898989899,
+  "precision_when_accepted": 0.7278911564625851,
+  "coverage_correct": 0.7205387205387206,
+  "ms_per_plate": 3.686654447305082,
+  "failures": [
+    {
+      "id": "0001_license_plate_1",
+      "confidence": 0.639,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0025_license_plate_1",
+      "confidence": 0.394,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0053_license_plate_1",
+      "confidence": 0.548,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0056_license_plate_1",
+      "confidence": 0.33,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0083_license_plate_2",
+      "confidence": 0.424,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0100_license_plate_1",
+      "confidence": 0.653,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0103_license_plate_1",
+      "confidence": 0.625,
+      "plausible": false,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+0l",
+      "edits": {
+        "sub": 4,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0139_license_plate_1",
+      "confidence": 0.698,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0146_license_plate_1",
+      "confidence": 0.431,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0150_license_plate_1",
+      "confidence": 0.423,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0177_license_plate_1",
+      "confidence": 0.896,
+      "plausible": true,
+      "gt_shape": "1d+2l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0178_license_plate_1",
+      "confidence": 0.794,
+      "plausible": true,
+      "gt_shape": "2d+2l",
+      "pred_shape": "2d+2l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0188_license_plate_1",
+      "confidence": 0.79,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0248_license_plate_1",
+      "confidence": 0.563,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0264_license_plate_1",
+      "confidence": 0.381,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0309_license_plate_1",
+      "confidence": 0.9,
+      "plausible": true,
+      "gt_shape": "1d+2l",
+      "pred_shape": "1d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0317_license_plate_1",
+      "confidence": 0.602,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0341_license_plate_1",
+      "confidence": 0.558,
+      "plausible": true,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0346_license_plate_1",
+      "confidence": 0.561,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0369_license_plate_1",
+      "confidence": 0.248,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0485_license_plate_1",
+      "confidence": 0.315,
+      "plausible": true,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0552_license_plate_1",
+      "confidence": 0.35,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0642_license_plate_1",
+      "confidence": 0.399,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0681_license_plate_1",
+      "confidence": 0.757,
+      "plausible": true,
+      "gt_shape": "1d+3l",
+      "pred_shape": "1d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0698_license_plate_1",
+      "confidence": 0.83,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0719_license_plate_1",
+      "confidence": 0.478,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+1l",
+      "edits": {
+        "sub": 3,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0730_license_plate_1",
+      "confidence": 0.65,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+1l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0764_license_plate_1",
+      "confidence": 0.629,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0769_license_plate_1",
+      "confidence": 0.51,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 1
+      }
+    },
+    {
+      "id": "0809_license_plate_1",
+      "confidence": 0.545,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 5,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0891_license_plate_1",
+      "confidence": 0.602,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 2,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0893_license_plate_1",
+      "confidence": 0.695,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 4,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "0974_license_plate_1",
+      "confidence": 0.389,
+      "plausible": true,
+      "gt_shape": "3d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "1028_license_plate_1",
+      "confidence": 0.806,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "1080_license_plate_2",
+      "confidence": 0.395,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "3d+2l",
+      "edits": {
+        "sub": 2,
+        "del": 1,
+        "ins": 1
+      }
+    },
+    {
+      "id": "1094_license_plate_1",
+      "confidence": 0.834,
+      "plausible": true,
+      "gt_shape": "4d+2l",
+      "pred_shape": "4d+2l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "1101_license_plate_1",
+      "confidence": 0.576,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 1,
+        "del": 0,
+        "ins": 0
+      }
+    },
+    {
+      "id": "1102_license_plate_1",
+      "confidence": 0.624,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "1147_license_plate_1",
+      "confidence": 0.794,
+      "plausible": true,
+      "gt_shape": "4d+3l",
+      "pred_shape": "3d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 1,
+        "ins": 0
+      }
+    },
+    {
+      "id": "1189_license_plate_1",
+      "confidence": 0.664,
+      "plausible": true,
+      "gt_shape": "4d+0l",
+      "pred_shape": "4d+3l",
+      "edits": {
+        "sub": 0,
+        "del": 0,
+        "ins": 3
+      }
+    }
+  ],
+  "recognizer": "crnn",
+  "deskew": false
+}

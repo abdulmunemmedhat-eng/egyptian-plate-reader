@@ -1,0 +1,62 @@
+{
+  "legacy_split_recipe": "sorted plate ids, random.Random(7).shuffle, cut 70/15/15",
+  "current_split_recipe": "splits are grouped by car: near-duplicate photos stay in one split",
+  "legacy_counts": {
+    "train": 1384,
+    "val": 297,
+    "test": 297
+  },
+  "current_counts": {
+    "train": 1384,
+    "val": 297,
+    "test": 297
+  },
+  "legacy_equals_current": false,
+  "legacy_train_plates": 1384,
+  "overlap_legacy_train_with_current_val": 196,
+  "overlap_legacy_train_with_current_test": 197,
+  "examples": [
+    "0088_license_plate_1",
+    "0090_license_plate_1",
+    "0105_license_plate_1",
+    "0118_license_plate_1",
+    "0131_license_plate_1",
+    "0133_license_plate_1",
+    "0138_license_plate_1",
+    "0173_license_plate_1",
+    "0179_license_plate_1",
+    "0183_license_plate_1",
+    "0202_license_plate_1",
+    "0212_license_plate_1",
+    "0220_license_plate_1",
+    "0227_license_plate_1",
+    "0235_license_plate_1",
+    "0257_license_plate_1",
+    "0273_license_plate_1",
+    "0275_license_plate_1",
+    "0298_license_plate_1",
+    "0301_license_plate_1"
+  ],
+  "measured": {
+    "val_clean": {
+      "correct": 64,
+      "plates": 101,
+      "exact": 0.6336633663366337
+    },
+    "val_overlap": {
+      "correct": 137,
+      "plates": 196,
+      "exact": 0.6989795918367347
+    },
+    "test_clean": {
+      "correct": 74,
+      "plates": 100,
+      "exact": 0.74
+    },
+    "test_overlap": {
+      "correct": 140,
+      "plates": 197,
+      "exact": 0.7106598984771574
+    }
+  }
+}
