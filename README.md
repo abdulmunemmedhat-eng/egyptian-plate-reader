@@ -409,3 +409,4 @@ re-measured by downloading the data, not by looking at pictures here.
 الموديل بيرفضهم بثقة منخفضة بدل ما يرجّعهم كإجابة.
 
 المشروع للتعلم والبورتفوليو، مش جاهز لاستخدام حقيقي في مخالفات أو أنظمة مرورية.
+- Project guide: [PDF](docs/egyptian-plate-reader-project-guide.pdf)
